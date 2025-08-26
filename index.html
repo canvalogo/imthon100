@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="./main.css">
+</head>
+
+<body>
+
+  <div class="box">
+    <img src="Heading 1.png" alt="">
+  </div>
+
+  <style>
+    .bg-1 {
+      display: flex;
+      gap: 10px;
+      padding: 10px;
+      border-radius: 5px;
+      justify-content: center;
+      align-items: center;
+
+    }
+
+
+    input [type="text"] {
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      padding: 8px 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .all-btn {
+      background: #f2f2f2;
+    }
+
+    .sort-btn {
+      background: #f2f2f2;
+    }
+
+    .search-btn {
+      background: #d9534f;
+      color: white;
+    }
+
+    button:hover {
+      opacity: 0.8;
+    }
+
+    .card-body {
+      justify-content: center;
+      align-items: center;
+      gap: 7px;
+  
+    }
+    .card{
+      background-color: rgb(23, 22, 22);
+    }
+    .all-btn{
+      color: black;
+
+    }
+    .sort-btn{
+      color: black;
+    }
+  </style>
+   <div class="bg-1">
+    <input type="text" placeholder="Enter your movie name" id="input">
+     <button class="btn btn-primary" id="btnAz">sort A-z</button>
+    <button class="btn btn-primary" id="btnZa">sort Z-a</button>
+
+
+  
+
+    <button class="all-btn">All</button>
+    <button class="sort-btn ">Sort</button>
+    <button class="search-btn" id="search-btn">Search</button>
+
+    <details class="dropdown">
+      <summary class="btn btn-primary m-1 ">category</summary>
+    <ul class="menu dropdown-content bg-base-100 rounded-box"></ul>
+    
+
+    <ul class="menu dropdown-content bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm max-h-52 overflow-x-auto"
+    id="categoryBox">
+  
+    </ul>
+   
+    </details>
+   
+  </div>
+
+
+
+  <div class="flex flex-wrap gap-8 justify-center" id="wrapper"></div>
+   
+
+    
+</body>
+
+</html>
+
+
+<script type="module" src="./movies.js"></script>
+<script type="module" src="./main.js"></script>
+</body>
+
+</html>
